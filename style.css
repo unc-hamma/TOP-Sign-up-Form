@@ -1,11 +1,12 @@
 @font-face {
     font-family: 'grafitti';
-    src: url('fonts/grafittiposter1.woff2') format('woff2'),
-        url('fonts/grafittiposter1.woff2') format('woff');
+    src: url('fonts/grafittiposter1.woff2') format('woff2');
     font-weight: normal;
     font-style: normal;
     font-display: swap;
 }
+
+@import url('https://fonts.googleapis.com/css2?family=Aldrich&family=Knewave&family=Oxygen:wght@300;400;700&display=swap');
 
 body {
     font-size: 20px;
@@ -13,6 +14,9 @@ body {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    font-family: "Oxygen", sans-serif;
+    font-weight: 550;
+    font-style: normal;
 }
 
 .container{
@@ -45,4 +49,45 @@ body {
     font-family: 'grafitti', Arial, Helvetica, sans-serif;
     font-size: 4rem;
     color: rgb(87, 87, 80);
+}
+
+.right-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    flex: 1;
+    background-color: rgb(180, 189, 184);
+}
+
+.form-container, .intro, .outro {
+    padding: 40px;
+}
+
+.form-container {
+    background-color: rgb(212, 207, 200);
+}
+
+.form-row {
+    display: flex;
+    flex-direction: row;
+    width: 75%;
+    justify-content: space-between;
+    margin: 10px;
+}
+
+.form-entry {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+input {
+    width: 300px;
+    height: 2em;
+}
+
+button {
+    padding: 8px 16px;
+    background-color: beige;
+    border-radius: 10px;    
 }
